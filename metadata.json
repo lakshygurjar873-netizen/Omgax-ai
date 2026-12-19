@@ -1,0 +1,11 @@
+{
+  "name": "Remix OMEGAX AI",
+  "description": "A secure, multilingual Android assistant featuring advanced reasoning, long-term memory, and modular multi-model intelligence for complex tasks.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
